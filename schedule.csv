@@ -1,0 +1,55 @@
+Method,Day,Time Slot,Time,Course ID,Course Name,Department,Credit Hours,Room,Teachers
+CSP,Monday,1,8:30 - 11:20,EL-2003,Computer Organization and Assemly Language Lab (SE),SE,1,C-Margala 1,Mr. Zeshan Khan
+CSP,Monday,1,8:30 - 11:20,CL-3001,Computer Networks Lab (CS),CS,1,C-Margala 3,Dr. Danish Shehzad
+CSP,Monday,2,11:30 - 2:20,AL-2002,Artificial Intelligence Lab (BS-Robotics),CS,1,C-Margala 1,Mr. Aamir Gulzar
+CSP,Monday,1,8:30 - 11:20,AL-3002,Machine Learning Lab (AI),AI,1,C-Margala 4,Mr. Ahmad Raza
+CSP,Monday,2,10:00 - 11:20,AI-2001,Programming for Artificial Intelligence (AI),AI,3,C-301,Mr. Ahmad Raza
+CSP,Tuesday,1,8:30 - 9:50,AI-2001,Programming for Artificial Intelligence (AI),AI,3,C-301,Mr. Ahmad Raza
+CSP,Monday,2,10:00 - 11:20,CS-1002,Programming Fundamentals (SE),SE,3,C-302,Mr. Bilal Khalid Dar
+CSP,Tuesday,1,8:30 - 9:50,CS-1002,Programming Fundamentals (SE),SE,3,C-302,Mr. Bilal Khalid Dar
+CSP,Monday,3,11:30 - 12:50,CS-2001,Data Structures (SE),SE,3,C-301,Dr. Usman Habib
+CSP,Tuesday,2,10:00 - 11:20,CS-2001,Data Structures (SE),SE,3,C-301,Dr. Usman Habib
+CSP,Monday,4,1:00 - 2:20,EE-2003,Computer Organization and Assemly Language (SE),SE,3,C-301,Mr. Zeshan Khan
+CSP,Tuesday,3,11:30 - 12:50,EE-2003,Computer Organization and Assemly Language (SE),SE,3,C-301,Mr. Zeshan Khan
+CSP,Monday,5,2:30 - 3:50,SE-2001,Software Requirements Engineering (SE),SE,3,C-301,Ms. Shafaq Riaz
+CSP,Tuesday,4,1:00 - 2:20,SE-2001,Software Requirements Engineering (SE),SE,3,C-301,Ms. Shafaq Riaz
+CSP,Monday,6,4:00 - 5:20,SE-4001,Software Re-Engineering (SE),SE,3,C-301,Ms. Nida Zafar
+CSP,Tuesday,5,2:30 - 3:50,SE-4001,Software Re-Engineering (SE),SE,3,C-301,Ms. Nida Zafar
+CSP,Tuesday,6,4:00 - 5:20,SE-4002,Fundamentals of Software Project Management (SE),SE,3,C-301,Dr. Kamran Ali
+CSP,Wednesday,1,8:30 - 9:50,SE-4002,Fundamentals of Software Project Management (SE),SE,3,C-301,Dr. Kamran Ali
+CSP,Wednesday,2,10:00 - 11:20,SE-4033,Formal Methods in Software Engineering (SE-Supporting-III),SE,3,C-301,Mr. Hassan Raza
+CSP,Thursday,1,8:30 - 9:50,SE-4033,Formal Methods in Software Engineering (SE-Supporting-III),SE,3,C-301,Mr. Hassan Raza
+CSP,Wednesday,3,11:30 - 12:50,SE-4091,Final Year Project-I (SE),SE,3,C-301,FYP Committee
+CSP,Thursday,2,10:00 - 11:20,SE-4091,Final Year Project-I (SE),SE,3,C-301,FYP Committee
+CSP,Wednesday,4,1:00 - 2:20,SE-4092,Final Year Project-II (SE),SE,3,C-301,FYP Committee
+CSP,Thursday,3,11:30 - 12:50,SE-4092,Final Year Project-II (SE),SE,3,C-301,FYP Committee
+CSP,Monday,1,8:30 - 9:50,CS-1005,Discrete Structures (CY),CY,3,C-301,Dr. Subhan Ullah
+CSP,Tuesday,2,10:00 - 11:20,CS-1005,Discrete Structures (CY),CY,3,C-302,Dr. Subhan Ullah
+CSP,Monday,2,10:00 - 11:20,CY-2004,Cyber Security (CY),CY,3,C-303,Mr. Mehmood ul Hassan
+CSP,Tuesday,1,8:30 - 9:50,CY-2004,Cyber Security (CY),CY,3,C-303,Mr. Mehmood ul Hassan
+CSP,Monday,3,11:30 - 12:50,CY-3003,Information Assurance (CY),CY,3,C-302,Dr. Ayesha Khan
+CSP,Tuesday,4,1:00 - 2:20,CY-3003,Information Assurance (CY),CY,3,C-302,Dr. Ayesha Khan
+CSP,Monday,4,1:00 - 2:20,CY-4001,Secure Software Design (CY),CY,3,C-302,Ms. Sadia Rehman
+CSP,Tuesday,3,11:30 - 12:50,CY-4001,Secure Software Design (CY),CY,3,C-302,Ms. Sadia Rehman
+CSP,Monday,5,2:30 - 3:50,CY-4045,Blockchain and Cryptocurrency (CY),CY,3,C-302,Mr. Tariq Mahmood
+CSP,Tuesday,6,4:00 - 5:20,CY-4045,Blockchain and Cryptocurrency (CY),CY,3,C-302,Mr. Tariq Mahmood
+CSP,Monday,6,4:00 - 5:20,CY-4091,Final Year Project-I (CY),CY,3,C-302,FYP Committee
+CSP,Tuesday,5,2:30 - 3:50,CY-4091,Final Year Project-I (CY),CY,3,C-302,FYP Committee
+CSP,Wednesday,1,8:30 - 9:50,CY-4092,Final Year Project-II (CY),CY,3,C-302,FYP Committee
+CSP,Thursday,1,8:30 - 9:50,CY-4092,Final Year Project-II (CY),CY,3,C-302,FYP Committee
+CSP,Monday,3,11:30 - 12:50,CS-2008,Numerical Computing (CS),CS,3,C-303,Dr. Imran Ashraf
+CSP,Tuesday,1,8:30 - 9:50,CS-2008,Numerical Computing (CS),CS,3,C-304,Dr. Imran Ashraf
+CSP,Monday,4,1:00 - 2:20,CS-3001,Computer Networks (CS+Robotics),CS,3,C-303,Dr. Danish Shehzad
+CSP,Tuesday,2,10:00 - 11:20,CS-3001,Computer Networks (CS+Robotics),CS,3,C-303,Dr. Danish Shehzad
+CSP,Monday,5,2:30 - 3:50,CS-3004,Software Design and Analysis (CS+Robotics),CS,3,C-303,Mr. Majid Hussain
+CSP,Tuesday,3,11:30 - 12:50,CS-3004,Software Design and Analysis (CS+Robotics),CS,3,C-303,Mr. Majid Hussain
+CSP,Monday,6,4:00 - 5:20,CS-3005,Theory of Automata (CS+Robotics),CS,3,C-303,Dr. Mehreen Alam
+CSP,Tuesday,4,1:00 - 2:20,CS-3005,Theory of Automata (CS+Robotics),CS,3,C-303,Dr. Mehreen Alam
+CSP,Tuesday,5,2:30 - 3:50,CS-3015,Robotics Technology (BS-Robotics),CS,3,C-303,Ms. Umarah Qaseem
+CSP,Wednesday,1,8:30 - 9:50,CS-3015,Robotics Technology (BS-Robotics),CS,3,C-303,Ms. Umarah Qaseem
+CSP,Tuesday,6,4:00 - 5:20,AI-2002,Artificial Intelligence (BS-Robotics),CS,3,C-303,Mr. Aamir Gulzar
+CSP,Wednesday,2,10:00 - 11:20,AI-2002,Artificial Intelligence (BS-Robotics),CS,3,C-302,Mr. Aamir Gulzar
+CSP,Monday,1,8:30 - 9:50,EE-1005,Digital Logic Design (DS),DS,3,C-302,Mr. Sohail Abbas
+CSP,Tuesday,2,10:00 - 11:20,EE-1005,Digital Logic Design (DS),DS,3,C-304,Mr. Sohail Abbas
+CSP,Monday,2,10:00 - 11:20,DS-2001,Introduction to Data Science (DS),DS,3,C-304,Ms. Saira Qamar
+CSP,Tuesday,1,8:30 - 9:50,DS-2001,Introduction to Data Science (DS),DS,3,C-305,Ms. Saira Qamar

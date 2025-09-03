@@ -1,0 +1,55 @@
+Method,Day,Time Slot,Time,Course ID,Course Name,Department,Credit Hours,Room,Teachers
+GA,Monday,2,10:00 - 11:20,CS-1002,Programming Fundamentals (SE),SE,3,C-302,Mr. Bilal Khalid Dar
+GA,Tuesday,1,8:30 - 9:50,CS-1002,Programming Fundamentals (SE),SE,3,C-302,Mr. Bilal Khalid Dar
+GA,Monday,5,2:30 - 3:50,CS-1005,Discrete Structures (CY),CY,3,A-118 (MEDC),Dr. Subhan Ullah
+GA,Tuesday,2,10:00 - 11:20,CS-1005,Discrete Structures (CY),CY,3,C-302,Dr. Subhan Ullah
+GA,Monday,3,11:30 - 12:50,CS-2001,Data Structures (SE),SE,3,C-405,Dr. Usman Habib
+GA,Tuesday,2,10:00 - 11:20,CS-2001,Data Structures (SE),SE,3,C-301,Dr. Usman Habib
+GA,Monday,3,11:30 - 12:50,CS-2008,Numerical Computing (CS),CS,3,C-303,Dr. Imran Ashraf
+GA,Thursday,6,4:00 - 5:20,CS-2008,Numerical Computing (CS),CS,3,C-402,Dr. Imran Ashraf
+GA,Thursday,2,10:00 - 11:20,CS-3001,Computer Networks (CS+Robotics),CS,3,C-305,Dr. Danish Shehzad
+GA,Tuesday,2,10:00 - 11:20,CS-3001,Computer Networks (CS+Robotics),CS,3,C-303,Dr. Danish Shehzad
+GA,Monday,5,2:30 - 3:50,CS-3004,Software Design and Analysis (CS+Robotics),CS,3,C-303,Mr. Majid Hussain
+GA,Wednesday,4,1:00 - 2:20,CS-3004,Software Design and Analysis (CS+Robotics),CS,3,C-303,Mr. Majid Hussain
+GA,Wednesday,3,11:30 - 12:50,CS-3005,Theory of Automata (CS+Robotics),CS,3,C-303,Dr. Mehreen Alam
+GA,Tuesday,4,1:00 - 2:20,CS-3005,Theory of Automata (CS+Robotics),CS,3,C-303,Dr. Mehreen Alam
+GA,Tuesday,5,2:30 - 3:50,CS-3015,Robotics Technology (BS-Robotics),CS,3,C-303,Ms. Umarah Qaseem
+GA,Thursday,3,11:30 - 12:50,CS-3015,Robotics Technology (BS-Robotics),CS,3,C-401,Ms. Umarah Qaseem
+GA,Thursday,5,2:30 - 3:50,CY-2004,Cyber Security (CY),CY,3,A-118 (MEDC),Mr. Mehmood ul Hassan
+GA,Wednesday,3,11:30 - 12:50,CY-2004,Cyber Security (CY),CY,3,A-118 (MEDC),Mr. Mehmood ul Hassan
+GA,Monday,3,11:30 - 12:50,CY-3003,Information Assurance (CY),CY,3,C-302,Dr. Ayesha Khan
+GA,Thursday,2,10:00 - 11:20,CY-3003,Information Assurance (CY),CY,3,A-118 (MEDC),Dr. Ayesha Khan
+GA,Monday,4,1:00 - 2:20,CY-4001,Secure Software Design (CY),CY,3,C-302,Ms. Sadia Rehman
+GA,Wednesday,2,10:00 - 11:20,CY-4001,Secure Software Design (CY),CY,3,C-405,Ms. Sadia Rehman
+GA,Thursday,4,1:00 - 2:20,CY-4045,Blockchain and Cryptocurrency (CY),CY,3,C-402,Mr. Tariq Mahmood
+GA,Tuesday,3,11:30 - 12:50,CY-4045,Blockchain and Cryptocurrency (CY),CY,3,C-405,Mr. Tariq Mahmood
+GA,Wednesday,5,2:30 - 3:50,CY-4091,Final Year Project-I (CY),CY,3,C-304,FYP Committee
+GA,Tuesday,5,2:30 - 3:50,CY-4091,Final Year Project-I (CY),CY,3,C-302,FYP Committee
+GA,Wednesday,4,1:00 - 2:20,CY-4092,Final Year Project-II (CY),CY,3,C-402,FYP Committee
+GA,Thursday,3,11:30 - 12:50,CY-4092,Final Year Project-II (CY),CY,3,A-118 (MEDC),FYP Committee
+GA,Wednesday,2,10:00 - 11:20,EE-1005,Digital Logic Design (DS),DS,3,C-402,Mr. Sohail Abbas
+GA,Tuesday,2,10:00 - 11:20,EE-1005,Digital Logic Design (DS),DS,3,C-304,Mr. Sohail Abbas
+GA,Monday,4,1:00 - 2:20,EE-2003,Computer Organization and Assemly Language (SE),SE,3,C-404,Mr. Zeshan Khan
+GA,Tuesday,3,11:30 - 12:50,EE-2003,Computer Organization and Assemly Language (SE),SE,3,C-301,Mr. Zeshan Khan
+GA,Monday,5,2:30 - 3:50,SE-2001,Software Requirements Engineering (SE),SE,3,C-301,Ms. Shafaq Riaz
+GA,Tuesday,4,1:00 - 2:20,SE-2001,Software Requirements Engineering (SE),SE,3,C-402,Ms. Shafaq Riaz
+GA,Wednesday,5,2:30 - 3:50,SE-4001,Software Re-Engineering (SE),SE,3,C-303,Ms. Nida Zafar
+GA,Tuesday,5,2:30 - 3:50,SE-4001,Software Re-Engineering (SE),SE,3,C-301,Ms. Nida Zafar
+GA,Wednesday,1,8:30 - 9:50,SE-4002,Fundamentals of Software Project Management (SE),SE,3,C-402,Dr. Kamran Ali
+GA,Thursday,4,1:00 - 2:20,SE-4002,Fundamentals of Software Project Management (SE),SE,3,C-401,Dr. Kamran Ali
+GA,Wednesday,2,10:00 - 11:20,SE-4033,Formal Methods in Software Engineering (SE-Supporting-III),SE,3,C-301,Mr. Hassan Raza
+GA,Thursday,5,2:30 - 3:50,SE-4033,Formal Methods in Software Engineering (SE-Supporting-III),SE,3,C-402,Mr. Hassan Raza
+GA,Wednesday,3,11:30 - 12:50,SE-4091,Final Year Project-I (SE),SE,3,C-301,FYP Committee
+GA,Thursday,2,10:00 - 11:20,SE-4091,Final Year Project-I (SE),SE,3,C-301,FYP Committee
+GA,Wednesday,4,1:00 - 2:20,SE-4092,Final Year Project-II (SE),SE,3,C-301,FYP Committee
+GA,Thursday,3,11:30 - 12:50,SE-4092,Final Year Project-II (SE),SE,3,C-301,FYP Committee
+GA,Thursday,3,11:30 - 12:50,AI-2001,Programming for Artificial Intelligence (AI),AI,3,C-302,Mr. Ahmad Raza
+GA,Tuesday,3,11:30 - 12:50,AI-2001,Programming for Artificial Intelligence (AI),AI,3,C-401,Mr. Ahmad Raza
+GA,Thursday,4,1:00 - 2:20,AI-2002,Artificial Intelligence (BS-Robotics),CS,3,C-403,Mr. Aamir Gulzar
+GA,Wednesday,2,10:00 - 11:20,AI-2002,Artificial Intelligence (BS-Robotics),CS,3,C-302,Mr. Aamir Gulzar
+GA,Monday,2,10:00 - 11:20,DS-2001,Introduction to Data Science (DS),DS,3,C-304,Ms. Saira Qamar
+GA,Thursday,2,10:00 - 11:20,DS-2001,Introduction to Data Science (DS),DS,3,C-304,Ms. Saira Qamar
+GA,Monday,1,8:30 - 11:20,EL-2003,Computer Organization and Assemly Language Lab (SE),SE,1,C-Margala 1,Mr. Zeshan Khan
+GA,Monday,1,8:30 - 11:20,CL-3001,Computer Networks Lab (CS),CS,1,C-Margala 3,Dr. Danish Shehzad
+GA,Monday,2,11:30 - 2:20,AL-2002,Artificial Intelligence Lab (BS-Robotics),CS,1,C-Margala 1,Mr. Aamir Gulzar
+GA,Monday,1,8:30 - 11:20,AL-3002,Machine Learning Lab (AI),AI,1,C-Margala 4,Mr. Ahmad Raza
